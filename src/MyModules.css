@@ -1,0 +1,156 @@
+.modules-page {
+  padding: clamp(1rem, 3vw, 2rem);
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.modules-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.modules-header h1 {
+  font-size: 22px;
+  color: #073850;
+  margin: 0 0 4px;
+}
+
+.modules-subtext {
+  font-size: 14px;
+  color: #5B8A99;
+  margin: 0;
+}
+
+.upload-button {
+  background: #05BFDB;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.upload-button:hover {
+  background: #049BB3;
+}
+
+.upload-button:disabled {
+  background: #9FD9E2;
+  cursor: not-allowed;
+}
+
+.upload-error {
+  background: #FCEBEB;
+  color: #791F1F;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 1rem;
+}
+
+.modules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modules-empty {
+  background: white;
+  border-radius: 12px;
+  border: 1px dashed #C9E8E2;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: #5B8A99;
+}
+
+.modules-empty-sub {
+  font-size: 13px;
+  color: #8FB4BD;
+  margin-top: 4px;
+}
+
+.module-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #E3F2EE;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.module-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.module-icon {
+  font-size: 20px;
+}
+
+.module-name {
+  font-size: 14px;
+  color: #073850;
+  margin: 0;
+  font-weight: 500;
+}
+
+.module-meta {
+  font-size: 12px;
+  color: #8FB4BD;
+  margin: 2px 0 0;
+}
+
+.module-status {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .module-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .modules-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .upload-button {
+    width: 100%;
+  }
+}
+
+.status-uploading {
+  background: #FAEEDA;
+  color: #633806;
+}
+
+.status-generating {
+  background: #FAEEDA;
+  color: #633806;
+}
+
+.status-ready {
+  background: #B8F3E4;
+  color: #04342C;
+}
+
+.status-failed {
+  background: #FCEBEB;
+  color: #791F1F;
+}
